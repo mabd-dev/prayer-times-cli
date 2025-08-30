@@ -14,7 +14,7 @@ Features
 ## Installation
 1.  **Install go package:**
     ```bash
-    go install github.com/mabd-dev/prayer-times-cli
+    go install github.com/mabd-dev/prayer-times-cli@latest
     ```
 2. **Rename cli command (optional)**
 
