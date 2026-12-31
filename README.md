@@ -20,7 +20,7 @@ Features
 
    go to `~/go/bin` and rename prayer-times-cli to prayers like this:
    ```sh
-   sudo mv prayer-times-cli prayers
+   sudo mv ~/go/bin/prayer-times-cli ~/go/bin/prayers
    ```
 
 ## Usage
